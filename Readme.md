@@ -40,7 +40,7 @@ DSA-Preparation
 
 | Topic               | Progress      |
 | ------------------- | ------------- |
-| Arrays              | ⏳ In Progress |
+| Arrays              |  Done          |
 | Strings             | ⏳ Pending     |
 | Linked List         | ⏳ Pending     |
 | Stack & Queue       | ⏳ Pending     |
