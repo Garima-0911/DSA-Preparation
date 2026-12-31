@@ -1,0 +1,17 @@
+class Solution {
+    public ListNode reverseList(ListNode head) {
+        ListNode before = null;
+        ListNode current = head;
+        ListNode save = null;
+
+        while(current!=null){
+            save = current.next;
+            current.next = before;
+            before = current;
+            current = save;
+        }
+        head = before;
+        return head;
+        
+    }
+}
